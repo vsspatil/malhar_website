@@ -1,0 +1,484 @@
+/* ================= PAGE ================= */
+.hiring-page {
+  width: 100%;
+  background: #ffffff;
+}
+
+/* ================= HERO ================= */
+.hiring-hero {
+  height: 75vh;
+  background: url("/images/hiring.jpg") center/cover no-repeat;
+  background-attachment: fixed;
+  position: relative;
+  z-index: 1;
+  overflow: visible;
+}
+
+.hero-overlay {
+  background: rgba(20, 20, 20, 0.65);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay h1 {
+  color: #ffffff;
+  font-size: 46px;
+  font-weight: 700;
+  text-align: center;
+  padding: 0 20px;
+}
+
+/* ================= ICON CARDS ================= */
+/* ================= ICON CARDS ================= */
+.icon-cards {
+  position: relative;
+  z-index: 10;
+  margin-top: 60px;          /* ✅ GAP AFTER HERO */
+  padding-bottom: 60px;     /* ✅ SPACE BELOW */
+}
+
+
+.cards-wrapper {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+  padding: 0 8%;
+}
+
+.icon-card {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 15px 20px;
+  text-align: center;
+  border-radius: 4px;
+  z-index: 11;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.icon-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(243, 21, 32, 0.534); /* red overlay */
+  z-index: 1;
+}
+
+
+/* MANUAL ICON IMAGE */
+.icon-card img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.icon-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.icon-card h4 {
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+}
+
+.icon-card img,
+.icon-card h4 {
+  position: relative;
+  z-index: 2;
+}
+
+.bg-digital {
+  background-image: url("/images/marketing1.jpg");
+}
+
+.bg-seo {
+  background-image: url("/images/seo.jpg");
+}
+
+.bg-branding {
+  background-image: url("/images/brand.jpg");
+}
+
+.bg-website {
+  background-image: url("/images/website.jpg");
+}
+
+.bg-performance {
+  background-image: url("/images/performance.jpg");
+}
+
+/* ================= ABOUT ================= */
+.about-section {
+  padding: 0px 2%;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.about-text h3 {
+  color: #1a0c3a;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.about-text p {
+  color: #555;
+  line-height: 1.7;
+}
+
+.job-section {
+  background: #ffffff;
+  padding: 30px 10%;
+}
+
+.job-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 100px;
+}
+
+.job-col h6 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #ffffff;
+  background-color: rgb(216, 5, 5);
+ 
+}
+
+.job-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.job-col li {
+  margin-bottom: 10px;
+  color: #444;
+  position: relative;
+  padding-left: 15px;
+}
+
+.job-col li::before {
+  content: "›";
+  position: absolute;
+  left: 0;
+  color: #f31520;
+}
+
+/* GAP BETWEEN GROUPS */
+.job-gap {
+  height: 30px;
+}
+
+/* ================= BOTTOM INFO ================= */
+.job-footer {
+  margin-top: 60px;
+  background: #f5f5f5;
+  padding: 25px 20px;
+  text-align: center;
+}
+
+.job-footer p {
+  font-size: 15px;
+  color: #333;
+  margin-bottom: 6px;}
+ 
+.icon-cards {
+  margin-top: 60px;
+  padding-bottom: 60px;
+}
+
+
+@media (max-width: 768px) {
+  .icon-card {
+    padding: 12px;
+  }
+}
+
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .job-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .job-section {
+    padding: 60px 6%;
+  }
+
+
+  .icon-cards {
+     margin-top: 40px;
+  }
+
+
+.cards-wrapper {
+  max-width: 1200px;
+  
+  padding: 0 15%;
+}
+
+.icon-card {
+  
+  text-align: center;
+  
+}
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .cards-wrapper {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-container {
+    flex-direction: column;
+  }
+
+  .cards-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .icon-card {
+    padding: 50px 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hiring-hero {
+    background-attachment: scroll;
+    background-attachment: fixed;
+  }
+  
+  .hiring-infographic {
+    background-attachment: scroll;
+    background-attachment: fixed;
+  }
+}
+@media (max-width: 480px) {
+  .cards-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+
+  .hero-overlay h1 {
+    font-size: 30px;
+  }
+
+  .icon-card img {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+
+/* ================= INFOGRAPHIC SECTION ================= */
+.hiring-infographic {
+  width: 100%;
+  padding: 0px 0;
+  background: url("/images/background.jpg") center / cover no-repeat;
+  background-attachment: fixed; /* 🔑 PARALLAX */
+  position: relative;
+}
+
+.hiring-infographic span{
+ color: rgb(233, 19, 19);
+}
+
+.infographic-overlay {
+  background: rgba(2, 12, 34, 0.719);
+  width: 100%;
+  height: 100%;
+  padding-bottom: 50px;
+}
+
+/* ---------- HEADER ---------- */
+.infographic-header {
+  max-width: 900px;
+  margin: 0 auto 70px;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.infographic-header h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 12px;
+  padding-top: 50px;
+}
+
+.infographic-header p {
+  font-size: 16px;
+  color: #cfd8e3;
+  line-height: 1.6;
+}
+
+/* ---------- BOXES ---------- */
+.infographic-container {
+  max-width: 900px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  padding: 0 20px;
+}
+
+/* GLASS CARD */
+.info-box {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 22px 26px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.info-box:hover {
+  transform: translateX(10px);
+  background: rgba(255, 255, 255, 0.18);
+}
+
+/* ICON */
+.info-icon {
+  min-width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.info-icon img {
+  width: 28px;
+  height: 28px;
+}
+
+/* TEXT */
+.info-text .step {
+  font-size: 22px;
+  font-weight: 700;
+  color: #6ec1ff;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.info-text h4 {
+  font-size: 18px;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.info-text p {
+  font-size: 14px;
+  color: #cfd8e3;
+  line-height: 1.3;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .hiring-infographic {
+    padding: 0px 0px;
+  }
+
+  .infographic-header h2 {
+    font-size: 28px;
+  }
+
+  .info-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .info-box:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .hiring-infographic {
+    padding: 0px 0px;
+  }
+  .infographic-header h2 {
+    font-size: 24px;
+  }
+
+  .infographic-header p {
+    font-size: 14px;
+  }
+
+  .info-text h4 {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .job-footer {
+    padding: 25px 14px;      /* full-width feel */
+  }
+
+  .job-footer p {
+    width: 100%;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+    text-align: center;
+  }
+
+  /* Remove pipe separators effect on mobile */
+  .job-footer p:first-child {
+    white-space: normal;
+  }
+}
+
+/* 🔧 FIX: Make text take full card width */
+.info-text {
+  width: 100%;
+  flex: 1;
+}
+
+.info-text p {
+  width: 100%;
+  text-align: left;
+}
+
+/* Mobile: keep center alignment */
+@media (max-width: 768px) {
+  .info-text p {
+    text-align: center;
+  }
+}
+
+.info-text p {
+  margin-bottom: 8px;
+}

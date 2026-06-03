@@ -1,0 +1,346 @@
+/* ================= PAGE ================= */
+.ad-page {
+  width: 100%;
+  background: #ffffff;
+}
+
+/* ================= HERO ================= */
+.ad-hero {
+  min-height: 80vh;
+  background: 
+    linear-gradient(rgba(17, 24, 56, 0.753), rgba(6, 12, 40, 0.8)),
+    url("/images/ad.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-attachment: fixed;
+}
+
+.ad-hero-overlay {
+  max-width: 900px;
+  padding: 0 20px;
+}
+
+.ad-hero h1 {
+  color: #ffffff;
+  font-size: 46px;
+  margin-bottom: 20px;
+}
+
+.ad-hero p {
+  color: #dcdcdc;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* ================= CONTENT ================= */
+.ad-content {
+  padding: 80px 10%;
+}
+
+/* TITLE AREA */
+.ad-heading {
+  margin-bottom: 50px;
+}
+
+.ad-title-bg {
+  display: inline-block;
+  background: #e30613;
+  color: #fff;
+  padding: 6px 18px;
+  font-size: 14px;
+  margin-bottom: 15px;
+  border-left: 5px solid rgb(6, 6, 75);
+}
+
+.ad-heading h2 {
+  font-size: 32px;
+  margin: 15px 0;
+}
+
+.ad-heading p {
+  color: #555;
+  max-width: 700px;
+  line-height: 1.6;
+}
+
+/* ================= BOXES ================= */
+.ad-box {
+  width: 100%;
+  background: #ffffff;
+  padding: 35px 30px;
+  margin-bottom: 30px;
+  border: 1px solid #eee;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  border-radius: 6px;
+}
+
+.box-intro {
+  font-size: 15px;
+  color: #444;
+  margin-bottom: 18px;
+}
+
+.ad-box ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.ad-box li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 10px;
+  color: #333;
+  line-height: 25px;
+}
+
+.ad-box li::before {
+  content: "›";
+  position: absolute;
+  left: 0;
+  color: #e30613;
+  font-weight: bold;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .ad-content {
+    padding: 70px 6%;
+  }
+
+  .ad-hero h1 {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 768px) {
+  .ad-hero {
+    min-height: 65vh;
+  }
+
+  .ad-hero h1 {
+    font-size: 32px;
+  }
+
+  .ad-hero p {
+    font-size: 16px;
+  }
+
+  .ad-heading h2 {
+    font-size: 26px;
+  }
+
+  .ad-box {
+    padding: 28px 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ad-hero h1 {
+    font-size: 26px;
+  }
+
+  .ad-hero p {
+    font-size: 14px;
+  }
+
+  .box-intro {
+    font-size: 14px;
+  }
+
+  .ad-box li {
+    font-size: 14px;
+  }
+}
+
+
+/* ================= HERO ================= */
+
+
+
+/* ================= CAMPAIGN ================= */
+.ad-campaign {
+  padding: 20px 8%;
+}
+
+.campaign-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  margin-bottom: 80px;
+}
+
+.campaign-row.reverse {
+  grid-template-columns: 1fr 1fr;
+}
+
+.campaign-text h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.small-text {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.small {
+  font-size: 16px;
+  color: #000000;
+  margin-bottom: 15px;
+}
+.campaign-text ul {
+  padding-left: 18px;
+}
+
+.campaign-text li {
+  margin-bottom: 8px;
+  font-size: 15px;
+  line-height: 30px;
+}
+
+.campaign-image img {
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.2);
+}
+
+/* ================= DETAILS ================= */
+/* ================= DETAILS ================= */
+.ad-details {
+  padding: 40px 10%;
+  background: #f8f8f8;
+}
+
+/* HEADER TAG */
+.detail-header {
+  margin-bottom: 30px;
+}
+
+.detail-tag {
+  display: inline-block;
+  background: #e30613;
+  color: #ffffff;
+  padding: 6px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom:0px;
+  border-left: 5px solid rgb(11, 11, 59);
+}
+
+/* GRID FOR TWO BLOCKS */
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  margin-bottom: 30px;
+}
+
+/* BLOCK */
+.detail-block {
+  background: #ffffff;
+  padding: 30px 28px;
+  border-radius: 10px;
+  margin-top: 10px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.detail-line {
+  font-weight: 600;
+  font-size: 17px;
+  margin-bottom: 14px;
+}
+
+.detail-block ul {
+  padding-left: 18px;
+}
+
+.detail-block li {
+  margin-bottom: 8px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .detail-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .ad-details {
+    padding: 60px 6%;
+  }
+
+  .detail-line {
+    font-size: 16px;
+  }
+
+  .detail-block {
+    padding: 25px 22px;
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .campaign-row {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .campaign-row.reverse {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  
+
+  .campaign-text h2 {
+    font-size: 24px;
+  }
+}
+
+/* ================= MOBILE TEXT FULL WIDTH FIX ================= */
+@media (max-width: 900px) {
+
+  .campaign-row,
+  .campaign-row.reverse {
+    grid-template-columns: 1fr;
+    text-align: left; /* 🔑 important */
+  }
+
+  .campaign-text {
+    width: 100%;
+  }
+
+  .campaign-text h2 {
+    width: 100%;
+    text-align: left;
+  }
+
+  .small-text,
+  .small {
+    width: 100%;
+    text-align: left;
+  }
+
+  .campaign-text ul {
+    width: 100%;
+    padding-left: 18px;
+  }
+
+  .campaign-text li {
+    width: 100%;
+    text-align: left;
+  }
+
+  .campaign-image {
+    width: 100%;
+  }
+}

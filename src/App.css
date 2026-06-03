@@ -1,0 +1,50 @@
+/* ================= ROOT APP ================= */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden; /* 🔥 IMPORTANT */
+}
+
+/* ================= COMMON HEADINGS ================= */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+/* ================= COMMON BUTTON STYLE (OPTIONAL) ================= */
+.primary-btn {
+  background: #b40000;
+  color: #ffffff;
+  padding: 12px 28px;
+  font-size: 14px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+  background: #8f0000;
+}
+
+/* ================= SECTION SPACING ================= */
+section {
+  width: 100%;
+  overflow-x: hidden; /* 🔥 STOP OVERFLOW */
+}
+
+/* ================= MEDIA QUERIES ================= */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 28px;
+  }
+}

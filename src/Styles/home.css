@@ -1,0 +1,315 @@
+/* ================= GLOBAL ================= */
+.home {
+  background: #ffffff;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.red {
+  color: #e11d2e;
+}
+
+.blue {
+  color: #0a2a66;
+}
+
+/* ================= SECTION 1 ================= */
+.info-section {
+  padding: 80px 5%;
+}
+
+.info-container {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+.info-image {
+  flex: 1.2;            /* image takes more space */
+ 
+}
+
+.info-image img {
+
+  max-width: 400px;     /* increase width */
+  height: 300px;        /* force height */
+  object-fit: cover;   /* prevent distortion */
+  display: block;
+  
+  
+}
+
+
+.info h2 {
+  font-size: 42px;
+  color: #182a4b;
+  margin-bottom: 20px;
+}
+
+.info p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #0a0a0a;
+}
+
+/* ================= SECTION 2 ================= */
+.who-section {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 36px;
+  color: #152749;
+  margin-bottom: 40px;
+}
+
+.who-bg1 {
+
+  min-height: 630px;   /* desktop */
+  height: auto;        /* allow grow */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  position: relative;
+}
+
+.who-overlay {
+  color: #fff;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+    background: rgba(0, 0, 0, 0.55); /* semi-transparent */
+  min-height: 100%;
+}
+
+
+.who-overlay p {
+  max-width: 800px;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+/* ================= SECTION 3 ================= */
+.mission-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 100px 0;
+}
+
+.mission-box {
+  width: 90%;
+  background: #ffffff;
+  padding: 80px 40px;
+  color: #121320;
+  text-align: center;
+  position: relative;
+}
+
+.mission-title {
+  position: absolute;
+  top: -22px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #e11d2e;
+  padding: 10px 30px;
+  border-left: 5px solid rgb(22, 22, 83);
+  border-radius: 5px;
+}
+
+.mission-title span {
+  background: #e11d2e;
+  color: #ffffff;
+  padding: 6px 20px;
+  font-weight: 600;
+  
+}
+
+.mission-box h2 {
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.mission-box p {
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+/* ================= SECTION 4 ================= */
+.clients-section {
+  background: #070822;
+  padding: 80px 5%;
+  text-align: center;
+}
+
+.clients-section h2 {
+  color: #fff;
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.clients-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 30px;
+}
+
+.clients-grid img {
+  width: 100%;
+  max-width: 160px;
+  margin: auto;
+  background: #fff;
+  padding: 15px;
+  border-radius: 20px;
+  border: 1px solid rgb(255, 6, 6) ;
+   box-shadow: 0 15px 40px rgba(180, 124, 124, 0.24);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+  .info-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .info h2 {
+    font-size: 32px;
+  }
+
+  .mission-box h2 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .who-bg1 {
+    background-attachment: scroll;
+    background-attachment: fixed;
+  }
+
+  .mission-box {
+    padding: 60px 20px;
+  }
+}
+
+/* ===== INFO IMAGE SIZE INCREASE ===== */
+
+
+/* ===== INFORMATION BADGE ===== */
+.info-badge {
+  display: inline-block;
+  background: #e11d2e;  /* red background */
+  color: #fff;
+  padding: 8px 112px;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 20px; /* gap between title & image */
+  border-radius: 3px;
+  border-left: 4px solid rgb(2, 2, 61);
+}
+
+.who-content {
+  max-width: 850px;
+  text-align: left;
+}
+
+.who-intro {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.who-subtitle {
+  font-size: 20px;
+  margin: 20px 0 10px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.who-content ul {
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+
+.who-content li {
+  margin-bottom: 10px;
+  line-height: 1.7;
+}
+
+.who-website {
+  display: inline-block;
+  margin-top: 15px;
+  color: #ffffff;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+
+@media (max-width: 600px) {
+
+  /* ===== FIX MISSION BOX PADDING ===== */
+  .mission-box {
+    padding: 70px 18px 40px;
+    width: 100%;
+  }
+
+  /* ===== FIX RED BUTTON (Our Mission) ===== */
+  .mission-title {
+    top: -18px;
+    padding: 8px 18px;
+  }
+
+  .mission-title span {
+    padding: 6px 14px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
+  /* ===== FIX HEADING ===== */
+  .mission-box h2 {
+    font-size: 22px;
+    line-height: 1.4;
+  }
+
+  /* ===== MAKE TEXT FULL WIDTH ===== */
+  .mission-box p {
+    max-width: 100%;
+    width: 100%;
+    font-size: 14px;
+    line-height: 1.7;
+    text-align: center;
+    word-break: break-word;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  /* ===== INFO SECTION FULL WIDTH TEXT ===== */
+  .info-container {
+    padding: 0 14px;              /* side space on mobile */
+  }
+
+  .info {
+    width: 100%;                  /* 🔥 take full width */
+    max-width: 100%;
+    text-align: left;             /* better readability */
+  }
+
+  .info h2 {
+    font-size: 22px;
+    line-height: 1.4;
+    word-break: break-word;
+  }
+
+  .info p {
+    width: 100%;
+    max-width: 100%;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+}
+

@@ -1,0 +1,234 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+/* ===== HERO ===== */
+.hero {
+  position: relative;
+  min-height: 100vh;
+}
+
+/* REMOVE GLOBAL BACKGROUND */
+.hero::before {
+  display: none;
+}
+
+/* ===== NAVBAR ===== */
+.hero-navbar {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  background: #fff;
+  border-radius: 6px;
+  z-index: 3;
+  padding: 0px 40px;
+}
+
+/* ===== DESKTOP NAV ===== */
+.nav-desktop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-logo img {
+  height: 80px;
+  width: 90px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links li {
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.nav-call {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #b40000;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.nav-call img {
+  width: 14px;
+  height: 14px;
+}
+
+/* ===== MOBILE NAV ===== */
+.nav-mobile {
+  display: none;
+}
+
+/* HAMBURGER */
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 22px;
+  height: 3px;
+  background: #b40000;
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+/* ===== MOBILE MENU ===== */
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  margin-top: 10px;
+  border-top: 1px solid #eee;
+  list-style: none;
+}
+
+.mobile-menu.show {
+  display: flex;
+}
+
+.mobile-menu li {
+  padding: 14px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+/* ===== HERO CONTENT ===== */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+}
+
+.nav-links a,
+.mobile-menu a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 🔴 LEFT RED WITH IMAGE */
+.hero-left {
+  background:
+    linear-gradient(rgba(180, 0, 0, 0.877), rgba(180, 0, 0, 0.644)),
+    url("/images/background.jpg"); /* 🔴 IMAGE 1 */
+  background-size: cover;
+  background-position: center;
+  padding: 140px 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-left h1 {
+  color: white;
+  font-size: 48px;
+}
+
+.hero-left span {
+  font-weight: 300;
+}
+
+.hero-btn {
+  margin-top: 30px;
+  border: 2px solid #fff;
+  background: transparent;
+  color: #fff;
+  padding: 12px 26px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* 🖼 RIGHT IMAGE */
+.hero-right {
+  background-image: url("/images/carousel.jpg"); /* 🔵 IMAGE 2 */
+  background-size: cover;
+  background-position: center;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+ .nav-links {
+  list-style: none;
+  }
+
+
+  .nav-desktop {
+    display: none;
+  }
+
+  .hero-navbar {
+
+  padding: 0px 20px;
+}
+  .nav-mobile {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .hamburger {
+    position: absolute;
+    left: 45%;
+    transform: translateX(-50%);
+  }
+
+  .nav-logo img {
+    height: 60px;
+    width: 60px;
+    transform: scale(1.25);
+  }
+
+  .hero-content {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-left {
+    padding: 160px 30px;
+  }
+
+  .hero-right {
+    min-height: 300px;
+  }
+
+  .hero-left h1 {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-left h1 {
+    font-size: 28px;
+  }
+
+  .nav-links {
+  list-style: none;
+  }
+  .nav-call {
+    font-size: 11px;
+    padding: 5px 8px;
+  }
+}

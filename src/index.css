@@ -1,0 +1,62 @@
+/* ================= GLOBAL RESET ================= */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================= ROOT ================= */
+html,
+body {
+  width: 100%;
+  overflow-x: hidden; /* 🔥 FIX RIGHT SIDE SCROLL */
+}
+
+/* ================= BODY ================= */
+body {
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+    sans-serif;
+
+  background-color: #ffffff;
+  color: #222;
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+/* ================= LINKS ================= */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ================= IMAGES ================= */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ================= BUTTON RESET ================= */
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  background: none;
+}
+
+/* ================= LIST RESET ================= */
+ul,
+ol {
+  list-style: none;
+}
+
+/* ================= CONTAINER UTILITY (OPTIONAL) ================= */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
